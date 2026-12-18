@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" audit="true" db_object_id="685aa76853859310a44b38b0a0490e53" extends="task" label="SN Travel Details" max_length="40" name="x_2338820_sn_tra_0_sn_travel_details" type="collection">
+        <element label="Visa Detail" max_length="40" name="visa_detail" type="string"/>
+        <element label="Passport Details" max_length="40" name="passport_details" type="string"/>
+        <element label="Start Date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Caller" max_length="32" name="caller" reference="sys_user" type="reference"/>
+        <element choice="3" label="Travel Type" max_length="255" name="travel_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Domestic" sequence="0" value="domestic"/>
+                <element inactive_on_update="false" label="International" sequence="1" value="international"/>
+            </choice>
+        </element>
+        <element label="Return Date" max_length="40" name="return_date" type="glide_date"/>
+        <element label="Return" max_length="40" name="return" type="boolean"/>
+        <element label="From" max_length="32" name="from" reference="cmn_location" type="reference"/>
+        <element label="Destination" max_length="32" name="destiation" reference="cmn_location" type="reference"/>
+    </element>
+</database>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="INSERT_OR_UPDATE">
+        <contains display_value="x_2338820_sn_tra_0.HR Case Reader" name="x_2338820_sn_tra_0.HR Case Reader">891b74b553019710a44b38b0a0490ed4</contains>
+        <role display_value="x_2338820_sn_tra_0.HR Case Approver" name="x_2338820_sn_tra_0.HR Case Approver">c79149b153419710a44b38b0a0490ec8</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 17:43:38</sys_created_on>
+        <sys_id>1be14d3553419710a44b38b0a0490e2e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2338820_sn_tra_0.HR Case Reader.x_2338820_sn_tra_0.HR Case Approver</sys_name>
+        <sys_package display_value="SN Travel Portal" source="x_2338820_sn_tra_0">6fdf8ba453c19310a44b38b0a0490e64</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Travel Portal">6fdf8ba453c19310a44b38b0a0490e64</sys_scope>
+        <sys_update_name>sys_user_role_contains_1be14d3553419710a44b38b0a0490e2e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 17:43:38</sys_updated_on>
+    </sys_user_role_contains>
+</record_update>

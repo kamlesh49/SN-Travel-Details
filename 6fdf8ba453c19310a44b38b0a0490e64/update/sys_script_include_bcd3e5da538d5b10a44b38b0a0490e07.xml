@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_2338820_sn_tra_0.getweatherinfo</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>getweatherinfo</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var getweatherinfo = Class.create();
+getweatherinfo.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+// This method we can call both side client side as will as server side
+	getInfo: function(cityName){
+
+		var city = cityName ? cityName: this.getParameter("syspara_city");
+
+		return"Weather seems normal at "+ this.getParameter("sysparm_city");
+	},
+
+	getDetails : function() {
+
+	},
+
+    type: 'getweatherinfo'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 09:40:55</sys_created_on>
+        <sys_id>bcd3e5da538d5b10a44b38b0a0490e07</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>getweatherinfo</sys_name>
+        <sys_package display_value="SN Travel Portal" source="x_2338820_sn_tra_0">6fdf8ba453c19310a44b38b0a0490e64</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="SN Travel Portal">6fdf8ba453c19310a44b38b0a0490e64</sys_scope>
+        <sys_update_name>sys_script_include_bcd3e5da538d5b10a44b38b0a0490e07</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-14 10:04:33</sys_updated_on>
+    </sys_script_include>
+</record_update>

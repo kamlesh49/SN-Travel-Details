@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>show visa and passport in Interantioal type</description>
+        <field>travel_type</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Type Internation Toggle visa passport</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+ //  if (isLoading || newValue === '') {
+   //   return;
+   //}
+
+   //Type appropriate comment here, and begin script below
+   if (newValue == "International" || newValue == "international") {
+	g_form.setMandatory("passport_details", true);
+      g_form.setDisplay("passport_details", true);
+	g_form.setMandatory("visa_detail", true);
+      g_form.setDisplay("visa_detail", true);
+   } else {
+ //g_form.clearValue("passport_details");
+ g_form.clearValue("visa_details");
+ g_form.setMandatory("passport_details", false);
+      g_form.setDisplay("passport_details", false);
+ g_form.setMandatory("visa_detail", false);
+      g_form.setDisplay("visa_detail", false);
+   }
+   
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 10:07:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e1d4c50153c91310a44b38b0a0490ef2</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>Type Internation Toggle visa passport</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SN Travel Portal" source="x_2338820_sn_tra_0">6fdf8ba453c19310a44b38b0a0490e64</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Travel Portal">6fdf8ba453c19310a44b38b0a0490e64</sys_scope>
+        <sys_update_name>sys_script_client_e1d4c50153c91310a44b38b0a0490ef2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 10:42:14</sys_updated_on>
+        <table>x_2338820_sn_tra_0_sn_travel_details</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

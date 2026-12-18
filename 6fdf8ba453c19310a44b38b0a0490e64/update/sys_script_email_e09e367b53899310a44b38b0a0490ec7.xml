@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>sn_travel_fields_validation</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript(current, template, email, email_action, event) {
+
+    // Helper function to print a row ONLY if the field is valid and not empty
+    function addRowIfNotEmpty(label, fieldName, useDisplayValue) {
+        if (current.isValidField(fieldName) && !current.getElement(fieldName).nil()) {
+            var val = useDisplayValue ? current.getDisplayValue(fieldName) : current.getValue(fieldName);
+            if (val && val.toString().trim() !== '') {
+                template.print('<tr>');
+                template.print('<th align="left" style="background-color: #f4f4f4; width: 35%;">' + label + '</th>');
+                template.print('<td>' + val + '</td>');
+                template.print('</tr>');
+            }
+        }
+    }
+
+    template.print('<div style="font-family: Arial, sans-serif; line-height: 1.6;">');
+    template.print('<h3>Travel Request Details</h3>');
+    template.print('<table border="1" cellpadding="6" cellspacing="0" style="border-collapse: collapse; width: 100%; max-width: 600px;">');
+
+    // Display only the 5 requested fields (hides empty ones)
+    addRowIfNotEmpty('Caller', 'caller', true);
+    addRowIfNotEmpty('From', 'from', true);
+    addRowIfNotEmpty('Destination', 'destination', true);
+    addRowIfNotEmpty('Start Date', 'start_date', true);
+    addRowIfNotEmpty('Return Date', 'return_date', true);
+
+    template.print('</table>');
+
+    // Build mailto links to open Outlook with pre-filled Subject and Body
+    var instanceEmail = gs.getProperty('glide.email.user');
+    var recordNumber  = current.getValue('number') || '';
+    var watermark     = email.watermark || '';
+
+    var approveSubject = encodeURIComponent('Re: ' + recordNumber + ' - Approve');
+    var approveBody    = encodeURIComponent('I approve this travel request.\n\n' + watermark);
+
+    var rejectSubject  = encodeURIComponent('Re: ' + recordNumber + ' - Reject');
+    var rejectBody     = encodeURIComponent('I reject this travel request.\n\n' + watermark);
+
+    var approveLink = 'mailto:' + instanceEmail + '?subject=' + approveSubject + '&body=' + approveBody;
+    var rejectLink  = 'mailto:' + instanceEmail + '?subject=' + rejectSubject + '&body=' + rejectBody;
+
+    // Print Approve and Reject buttons
+    template.print('<div style="margin-top: 20px;">');
+    template.print('<a href="' + approveLink + '" style="background-color: #28a745; color: #ffffff; padding: 10px 20px; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block; margin-right: 10px;">Approve</a>');
+    template.print('<a href="' + rejectLink + '" style="background-color: #dc3545; color: #ffffff; padding: 10px 20px; text-decoration: none; border-radius: 4px; font-weight: bold; display: inline-block;">Reject</a>');
+    template.print('</div>');
+
+    template.print('</div>');
+
+})(current, template, email, email_action, event);
+]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 08:14:20</sys_created_on>
+        <sys_id>e09e367b53899310a44b38b0a0490ec7</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>sn_travel_fields_validation</sys_name>
+        <sys_package display_value="SN Travel Portal" source="x_2338820_sn_tra_0">6fdf8ba453c19310a44b38b0a0490e64</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Travel Portal">6fdf8ba453c19310a44b38b0a0490e64</sys_scope>
+        <sys_update_name>sys_script_email_e09e367b53899310a44b38b0a0490ec7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 08:28:27</sys_updated_on>
+    </sys_script_email>
+</record_update>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Show Passport and Visa on International tavel type</description>
+        <field>travel_type</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Type International</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+/** 	var passport = g_form.getValue("passport_details");
+	var visa =g_form.getValue("visa_detail");
+
+	if(newValue=='International')
+	{
+		g_form.setDisabled("passport_details", true);
+		g_form.setDisplay("visa_detail",true);
+	}
+	else{
+		g_form.setDisabled(passport, true);
+		g_form.setDisplay(visa,true);
+	}
+   **/
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 09:27:33</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>399afcc553491310a44b38b0a0490ecf</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Type International</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SN Travel Portal" source="x_2338820_sn_tra_0">6fdf8ba453c19310a44b38b0a0490e64</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SN Travel Portal">6fdf8ba453c19310a44b38b0a0490e64</sys_scope>
+        <sys_update_name>sys_script_client_399afcc553491310a44b38b0a0490ecf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 09:46:47</sys_updated_on>
+        <table>x_2338820_sn_tra_0_sn_travel_details</table>
+        <type>onChange</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="SN Travel Portal">6fdf8ba453c19310a44b38b0a0490e64</application>
+        <file_path/>
+        <instance_id>3db9bd90fbcdd71c0921f633beefdcb8</instance_id>
+        <instance_name>dev506414</instance_name>
+        <merge_base/>
+        <name>sys_script_client_399afcc553491310a44b38b0a0490ecf</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description&gt;Show Passport and Visa on International tavel type&lt;/description&gt;&lt;field&gt;travel_type&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Type International&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+   if (isLoading || newValue === '') {
+      return;
+   }
+
+   //Type appropriate comment here, and begin script below
+/** 	var passport = g_form.getValue("passport_details");
+	var visa =g_form.getValue("visa_detail");
+
+	if(newValue=='International')
+	{
+		g_form.setDisabled("passport_details", true);
+		g_form.setDisplay("visa_detail",true);
+	}
+	else{
+		g_form.setDisabled(passport, true);
+		g_form.setDisplay(visa,true);
+	}
+   **/
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-07 09:27:33&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;399afcc553491310a44b38b0a0490ecf&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_name&gt;Type International&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="SN Travel Portal" source="x_2338820_sn_tra_0"&gt;6fdf8ba453c19310a44b38b0a0490e64&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="SN Travel Portal"&gt;6fdf8ba453c19310a44b38b0a0490e64&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_399afcc553491310a44b38b0a0490ecf&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-07 09:46:47&lt;/sys_updated_on&gt;&lt;table&gt;x_2338820_sn_tra_0_sn_travel_details&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-438072287</payload_hash>
+        <record_name>Type International</record_name>
+        <reverted_from/>
+        <source>afdf8ba453c19310a44b38b0a0490efc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 09:46:47</sys_created_on>
+        <sys_id>fa910d4953891310a44b38b0a0490e2d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a24fe611e60000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 09:46:47</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>fa910d49f58913104fdbfb97a6efac2c</update_guid>
+        <update_guid_history>fa910d49f58913104fdbfb97a6efac2c:-438072287,290eb4c184891310f3067827802cb570:-981574385,777df84db60913104cdc62b16d5af837:-1356513394,1a4dbc4122891310afe5f86d236a93f9:-1643599606,053dbc41b98913106bf1ae192cd7d1f1:128740609</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-07 09:48:15</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>50a56d1fabaf4034b474d8da2676bed9</sys_id>
+        <sys_metadata>399afcc553491310a44b38b0a0490ecf</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Type International</sys_name>
+        <sys_package display_value="SN Travel Portal" source="x_2338820_sn_tra_0">6fdf8ba453c19310a44b38b0a0490e64</sys_package>
+        <sys_parent display_value="Sn Tra 0 Sn Travel Details">685aa76853859310a44b38b0a0490e53</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="SN Travel Portal">6fdf8ba453c19310a44b38b0a0490e64</sys_scope>
+        <sys_scope_delete display_value="">1a8558bfcae949bd84e48a8fceb9b711</sys_scope_delete>
+        <sys_update_name>sys_script_client_399afcc553491310a44b38b0a0490ecf</sys_update_name>
+        <sys_update_version display_value="sys_script_client_399afcc553491310a44b38b0a0490ecf">fa910d4953891310a44b38b0a0490e2d</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-07 09:48:15</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
